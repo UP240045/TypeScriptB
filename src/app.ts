@@ -1,5 +1,4 @@
-console.log("Hola Mundo")
-let a: number = 20;
-
-console.log(a);
-console.log(a + "hola");
+//import "./bases/let-const"
+//import "./bases/string";
+//import "./bases/number";
+import "./bases/animals"; 
